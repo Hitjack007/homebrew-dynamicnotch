@@ -1,8 +1,8 @@
 cask "dynamicnotch" do
-  version "27.5.4"
-  sha256 "f161da4d51f9e0952df4752f20bc52794b68a1c844296e3e720a15a67e152dda"
+  version "27.5.5"
+  sha256 "889db0bcc2aaa73443d287795cd63a2c02bab46ac0d08180d015dcaac8bb4478"
 
-  url "https://github.com/Hitjack007/DynamicNotch/releases/download/v27.5.4/DynamicNotch-27.5.4.dmg"
+  url "https://github.com/Hitjack007/DynamicNotch/releases/download/v27.5.5/DynamicNotch-27.5.5.dmg"
   name "DynamicNotch"
   desc "Turns the MacBook notch into a live system dashboard"
   homepage "https://github.com/Hitjack007/DynamicNotch"
